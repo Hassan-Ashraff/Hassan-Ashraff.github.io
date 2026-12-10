@@ -462,6 +462,10 @@ h1 {
   border-bottom-color: var(--accent);
 }
 
+.contact-mail + .contact-mail {
+  margin-top: 10px;
+}
+
 .contact-links {
   display: flex;
   flex-wrap: wrap;
