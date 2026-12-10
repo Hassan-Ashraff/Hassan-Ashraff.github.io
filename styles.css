@@ -359,6 +359,14 @@ h1 {
   color: var(--ink-3);
 }
 
+.card-wide .card-copy {
+  max-width: 62ch;
+}
+
+.card-wide .stats {
+  max-width: 460px;
+}
+
 .card-links {
   display: flex;
   flex-wrap: wrap;
@@ -571,7 +579,7 @@ h1 {
     gap: 18px;
   }
 
-  .cards > article:last-child {
+  .cards > .card-wide {
     grid-column: 1 / -1;
   }
 
