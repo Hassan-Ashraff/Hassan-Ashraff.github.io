@@ -571,6 +571,10 @@ h1 {
     gap: 18px;
   }
 
+  .cards > article:last-child {
+    grid-column: 1 / -1;
+  }
+
   .hero-body {
     grid-template-columns: 1fr 330px;
     gap: 72px;
